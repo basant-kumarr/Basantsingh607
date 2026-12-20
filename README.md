@@ -1,9 +1,9 @@
 # Basant Kumar
 
-**Business Analytics · Data Analytics · Applied AI**  
+**Engineering & Analytics · Electronics R&D · Business Analytics · Software**  
 📍 Celbridge, Co. Kildare, Ireland  
-🎓 MSc Business Analytics, Maynooth University — awarded October 2026, Second Class Honours Grade I  
-🔍 Exploring Business Analyst, Data Analyst, BI Analyst and applied AI/data opportunities.
+🎓 MSc Business Analytics, Maynooth University: awarded October 2026, Second Class Honours, Grade I (2:1) · BEng Electronics & Telecommunication Engineering  
+🔍 Open to engineering, analytics and technology roles in Ireland.
 
 For current projects, verified descriptions and portfolio links, please visit my main GitHub profile:
 
